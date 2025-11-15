@@ -1,0 +1,110 @@
+.autocomplete-j {
+    position: relative;
+    width: 100%;
+
+    --ac-fg: #1f2937;
+    --ac-bg: rgba(255, 255, 255, 0.5);
+    --ac-border: #e5e7eb;
+    --ac-muted: #9ca3af;
+    --ac-muted-hover: #4b5563;
+    --ac-item-hover: #eef2ff;
+
+    --ac-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    --ac-radius: 0.75rem;
+}
+
+
+:where(.j-input) {
+    width: 100%;
+    padding: 1rem 0.5rem;
+    box-shadow: var(--ac-shadow);
+    border: 1px solid var(--ac-border);
+    background-color: var(--ac-bg);
+    color: var(--ac-fg);
+    border-radius: var(--ac-radius)
+}
+
+:where(.j-input:focus) {
+    border-color: var(--ac-border);
+    outline: none;
+    box-shadow: none;
+}
+
+.j-input--open {
+    border-bottom: 0;
+    border-radius: 0.75rem 0.75rem 0 0;
+}
+
+.j-input--closed {
+    border-radius: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+
+.j-clear-icon,
+.j-chevron-icon {
+    position: absolute;
+    transform: translateY(-50%);
+}
+
+:where(.j-clear-icon) {
+    right: 2.25rem;
+    top: 50%;
+}
+
+:where(.j-chevron-icon) {
+    color: var(--ac-muted);
+    right: 0.75rem;
+    top: 50%;
+    transition: color 0.2s ease;
+}
+
+:where(.j-chevron-icon:hover) {
+    color: var(--ac-muted-hover);
+}
+
+
+.j-dropdown {
+    position: absolute;
+    width: 100%;
+    top: 100%;
+    left: 0;
+}
+
+:where(.j-dropdown) {
+    z-index: 50;
+    max-height: 15rem;
+    overflow-y: auto;
+    backdrop-filter: blur(4px);
+    border: 1px solid var(--ac-border);
+    border-top: none;
+    box-shadow: 0 1px 2px var(--ac-shadow);
+    border-radius: 0 0 0.75rem 0.75rem;
+    background-color: white;
+}
+
+:where(.j-dropdown-option) {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+:where(.j-dropdown-option:hover) {
+    background-color: var(--ac-item-hover);
+}
+
+:where(.j-dropdown-option-checked) {
+    background-color: #e0e7ff;
+    font-weight: 500;
+}
+
+:where(.j-option-checkbox) {
+    accent-color: #6366f1;
+    color:  #6366f1;
+}
+
+
+

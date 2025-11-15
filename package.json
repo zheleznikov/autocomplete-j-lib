@@ -1,0 +1,38 @@
+{
+  "name": "@zhele/autocomplete",
+  "version": "0.1.0",
+  "description": "Headless React autocomplete component with optional styles",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "style": "dist/index.css",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./style": "./dist/index.css"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18 <20",
+    "react-dom": ">=18 <20"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.26",
+    "@types/react-dom": "^18.3.7",
+    "tsup": "^8",
+    "typescript": "^5"
+  },
+  "license": "MIT",
+  "sideEffects": ["**/*.css"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zheleznikov/autocomplete-j-lib"
+  }
+}
